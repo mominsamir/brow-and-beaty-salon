@@ -16,7 +16,7 @@ links.querySelectorAll("a").forEach((a) =>
 );
 
 // Reveal on scroll
-const items = document.querySelectorAll(".card, .about-inner > *, .visit-inner > *, .gallery-grid img, section h2");
+const items = document.querySelectorAll(".card, .about-inner > *, .visit-inner > *, .gallery-grid img, .result, section h2");
 items.forEach((el) => el.classList.add("reveal"));
 const io = new IntersectionObserver(
   (entries) =>
