@@ -26,6 +26,10 @@
         document.getElementById("rating-stars").textContent = stars(p.rating);
         document.getElementById("rating-count").textContent = `${p.userRatingCount || 0} Google reviews`;
         document.getElementById("rating-summary").hidden = false;
+        document.getElementById("hero-rating-num").textContent = p.rating.toFixed(1);
+        document.getElementById("hero-stars").textContent = stars(p.rating);
+        document.getElementById("hero-rating-count").textContent = `${p.userRatingCount || 0} Google reviews`;
+        document.getElementById("hero-rating").hidden = false;
       }
       if (p.googleMapsURI) document.getElementById("reviews-link").href = p.googleMapsURI;
 

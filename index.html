@@ -16,13 +16,21 @@
     "@type": "BeautySalon",
     "name": "Brows & Beauty Salon",
     "telephone": "+1-437-313-5828",
+    "foundingDate": "2011",
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "09:00",
+      "closes": "21:00"
+    }],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "75 Bamburgh Circle",
       "addressLocality": "Scarborough",
       "addressRegion": "ON",
       "addressCountry": "CA"
-    }
+    },
+    "sameAs": ["https://www.facebook.com/share/1EMRkn3fgG/"]
   }
   </script>
 </head>
@@ -36,8 +44,10 @@
       <nav class="nav-links">
         <a href="#services">Services</a>
         <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
         <a href="#reviews">Reviews</a>
         <a href="#visit">Visit</a>
+        <a href="tel:+14373135828" class="nav-phone">(437) 313-5828</a>
         <a href="tel:+14373135828" class="btn btn-small">Call to book</a>
       </nav>
     </div>
@@ -45,14 +55,24 @@
 
   <main>
     <section class="hero">
-      <div class="container hero-inner">
-        <p class="eyebrow">Scarborough · Bamburgh Circle</p>
-        <h1>Beautiful brows,<br /><em>shaped with care.</em></h1>
-        <p class="lead">Precise threading, natural henna, refreshing facials and makeup in a friendly neighbourhood salon.</p>
-        <div class="hero-actions">
-          <a href="tel:+14373135828" class="btn">Book an appointment</a>
-          <a href="#services" class="btn btn-ghost">View services</a>
+      <div class="container hero-grid">
+        <div class="hero-inner">
+          <p class="eyebrow">Scarborough · Since 2011</p>
+          <h1>Beautiful brows,<br /><em>shaped with care.</em></h1>
+          <a href="#reviews" class="hero-rating" id="hero-rating" hidden>
+            <span class="stars" id="hero-stars"></span>
+            <span><strong id="hero-rating-num"></strong> · <span id="hero-rating-count"></span></span>
+          </a>
+          <p class="lead">Precise threading, natural henna, refreshing facials and makeup in a friendly neighbourhood salon, open 7 days a week.</p>
+          <div class="hero-actions">
+            <a href="tel:+14373135828" class="btn">Book an appointment</a>
+            <a href="sms:+14373135828" class="btn btn-ghost">Text us</a>
+          </div>
         </div>
+        <figure class="hero-photo">
+          <img src="images/brow-2.jpg" alt="Eyebrow threading in progress" width="900" height="600" />
+          <figcaption><strong>Open daily</strong> 9 AM – 9 PM</figcaption>
+        </figure>
       </div>
       <svg class="hero-arc" viewBox="0 0 600 600" aria-hidden="true">
         <path d="M60 330 C 170 200, 360 170, 540 250" />
@@ -102,20 +122,35 @@
 
     <section class="about" id="about">
       <div class="container about-inner">
-        <div class="about-art" aria-hidden="true">
-          <div class="circle c1"></div>
-          <div class="circle c2"></div>
-          <span>B&amp;B</span>
+        <div class="about-photo">
+          <img src="images/facial-1.jpg" alt="Facial treatment in a clean, bright treatment room" width="900" height="600" loading="lazy" />
+          <div class="since-badge"><span>Since</span><strong>2011</strong></div>
         </div>
         <div>
           <p class="eyebrow">About us</p>
           <h2>Your local beauty spot</h2>
-          <p>Brows &amp; Beauty Salon is a welcoming salon in Scarborough focused on the details that make you feel your best. Whether it's a quick brow tidy on your lunch break or getting ready for a big day, we take the time to get it right.</p>
+          <p>Brows &amp; Beauty Salon has been part of the Scarborough neighbourhood since 2011. We focus on the details that make you feel your best. Whether it's a quick brow tidy on your lunch break or getting ready for a big day, we take the time to get it right.</p>
           <ul class="checks">
-            <li>Skilled, careful threading</li>
+            <li>15+ years of threading experience</li>
+            <li>Skilled, gentle technique for sensitive skin</li>
             <li>Clean, hygienic practice</li>
-            <li>Walk-ins welcome when available</li>
+            <li>Open 7 days a week, walk-ins welcome when available</li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <p class="eyebrow">Gallery</p>
+        <h2>Brows, henna &amp; more</h2>
+        <div class="gallery-grid">
+          <img src="images/brow-3.jpg" alt="Eyebrow threading, side view" width="900" height="1350" loading="lazy" class="tall" />
+          <img src="images/henna-1.jpg" alt="Henna design on a palm" width="900" height="600" loading="lazy" />
+          <img src="images/makeup-1.jpg" alt="Makeup being applied with a brush" width="900" height="601" loading="lazy" />
+          <img src="images/henna-2.jpg" alt="Mandala henna design on the back of a hand" width="900" height="1350" loading="lazy" class="tall" />
+          <img src="images/makeup-2.jpg" alt="Makeup artist at work, seen in a mirror" width="900" height="600" loading="lazy" />
+          <img src="images/facial-2.jpg" alt="Applying skincare cream after a facial" width="900" height="1350" loading="lazy" class="tall" />
         </div>
       </div>
     </section>
@@ -148,8 +183,22 @@
             <dd>75 Bamburgh Circle<br />Scarborough, ON M1W</dd>
             <dt>Phone</dt>
             <dd><a href="tel:+14373135828">(437) 313-5828</a></dd>
-            <dt>Hours</dt>
-            <dd>Please call for today's hours</dd>
+            <dt>Call or text</dt>
+            <dd><a href="tel:+14373135828">Call</a> or <a href="sms:+14373135828">text</a> (437) 313-5828</dd>
+            <dt>Follow us</dt>
+            <dd><a href="https://www.facebook.com/share/1EMRkn3fgG/" target="_blank" rel="noopener">Facebook</a></dd>
+            <dt>Hours <span class="open-status" id="open-status"></span></dt>
+            <dd>
+              <table class="hours" id="hours">
+                <tr data-day="1"><th>Monday</th><td>9:00 AM – 9:00 PM</td></tr>
+                <tr data-day="2"><th>Tuesday</th><td>9:00 AM – 9:00 PM</td></tr>
+                <tr data-day="3"><th>Wednesday</th><td>9:00 AM – 9:00 PM</td></tr>
+                <tr data-day="4"><th>Thursday</th><td>9:00 AM – 9:00 PM</td></tr>
+                <tr data-day="5"><th>Friday</th><td>9:00 AM – 9:00 PM</td></tr>
+                <tr data-day="6"><th>Saturday</th><td>9:00 AM – 9:00 PM</td></tr>
+                <tr data-day="0"><th>Sunday</th><td>9:00 AM – 9:00 PM</td></tr>
+              </table>
+            </dd>
           </dl>
           <div class="hero-actions">
             <a href="tel:+14373135828" class="btn">Call now</a>
@@ -170,11 +219,16 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <a href="#top" class="logo">Brows <span>&amp;</span> Beauty</a>
-      <p>&copy; <span id="year"></span> Brows &amp; Beauty Salon · Scarborough, Ontario</p>
+      <p>&copy; <span id="year"></span> Brows &amp; Beauty Salon · Scarborough, Ontario · <a href="https://www.facebook.com/share/1EMRkn3fgG/" target="_blank" rel="noopener">Facebook</a></p>
     </div>
   </footer>
 
-  <a href="tel:+14373135828" class="call-fab" aria-label="Call the salon">☎</a>
+  <div class="fabs">
+    <a href="sms:+14373135828" class="fab fab-text" aria-label="Text the salon">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2Zm3 6.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm5 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm5 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z"/></svg>
+    </a>
+    <a href="tel:+14373135828" class="fab fab-call" aria-label="Call the salon">☎</a>
+  </div>
 
   <script src="config.js"></script>
   <script src="script.js"></script>
